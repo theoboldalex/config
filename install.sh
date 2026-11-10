@@ -26,3 +26,10 @@ ln -s $DOTFILES/scripts $CONFIG/scripts
 # emacs
 rm -rf $HOME/.emacs
 ln -s $DOTFILES/emacs/init.el $HOME/.emacs
+
+# claude code
+mkdir -p $HOME/.claude
+for f in settings.json statusline-command.sh; do
+  rm -f $HOME/.claude/$f
+  ln -s $DOTFILES/claude/$f $HOME/.claude/$f
+done
