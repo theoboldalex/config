@@ -52,17 +52,4 @@ for f in settings.json statusline-command.sh; do
   link "$DOTFILES/claude/$f" "$HOME/.claude/$f"
 done
 
-<<<<<<< HEAD
-# emacs
-rm -rf $HOME/.emacs
-ln -s $DOTFILES/emacs/init.el $HOME/.emacs
-
-# claude code
-mkdir -p $HOME/.claude
-for f in settings.json statusline-command.sh; do
-  rm -f $HOME/.claude/$f
-  ln -s $DOTFILES/claude/$f $HOME/.claude/$f
-done
-=======
 echo "Done."
->>>>>>> 53879e316e48cbaf40a75c9d098bf37399416c99
