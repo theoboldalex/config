@@ -22,17 +22,12 @@ if [ -f $HOME/.secrets ]; then
     source $HOME/.secrets
 fi
 
-autoload -U compinit && compinit
-zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
-
 # FZF (Ctrl+R history search)
 if command -v fzf >/dev/null 2>&1; then
     source <(fzf --zsh)
 fi
 
-# Machine-only config (not in the repo)
-if [ -f "$HOME/.zshrc.local" ]; then
-    source "$HOME/.zshrc.local"
-fi
+autoload -U compinit && compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 
 # zprof

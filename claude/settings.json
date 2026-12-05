@@ -1,17 +1,11 @@
 {
   "model": "opus",
-<<<<<<< HEAD
-  "enabledPlugins": {
-    "ponytail@ponytail": true,
-    "gopls-lsp@claude-plugins-official": true
-=======
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
   },
   "enabledPlugins": {
     "ponytail@ponytail": true
->>>>>>> 53879e316e48cbaf40a75c9d098bf37399416c99
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -29,14 +23,9 @@
       }
     }
   },
-<<<<<<< HEAD
   "theme": "dark",
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
   }
 }
-=======
-  "theme": "dark"
-}
->>>>>>> 53879e316e48cbaf40a75c9d098bf37399416c99
