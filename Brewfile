@@ -4,6 +4,7 @@ brew "jq"
 brew "fzf"
 brew "ripgrep"
 brew "neovim"
+brew "tree-sitter-cli"
 brew "lazygit"
 
 # Apps

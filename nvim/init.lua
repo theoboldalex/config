@@ -62,7 +62,7 @@ vim.pack.add({
     { src = "https://github.com/ibhagwan/fzf-lua" },
     { src = "https://github.com/Saghen/blink.cmp",               version = vim.version.range("1.*") },
     { src = "https://github.com/tpope/vim-fugitive" },
-    { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
+    { src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "main" },
 })
 require("mini.icons").setup()
 require("nvim-autopairs").setup()
@@ -120,12 +120,15 @@ require('lualine').setup({
 })
 
 -- treesitter
-require("nvim-treesitter.configs").setup({
-    auto_install = false,
-    ignore_install = {},
-    ensure_installed = { "c", "lua" },
-    sync_install = false,
-    highlight = { enable = true, additional_vim_regex_highlighting = false },
-    modules = {},
-    indent = { enable = true },
+-- installs need the tree-sitter CLI (brew "tree-sitter-cli"); no-op for parsers already present
+require("nvim-treesitter").install({
+    "asm", "blade", "c", "fennel", "go", "html", "java", "javascript",
+    "lua", "markdown", "markdown_inline", "php", "python", "typescript", "vimdoc", "vue",
+})
+vim.api.nvim_create_autocmd("FileType", {
+    callback = function(ev)
+        if pcall(vim.treesitter.start, ev.buf) then
+            vim.bo[ev.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+        end
+    end,
 })
