@@ -51,6 +51,9 @@ vim.diagnostic.config({ virtual_text = true })
 vim.lsp.config('*', { root_markers = { ".git" } })
 vim.lsp.enable({ 'clangd', 'lua' })
 
+-- prompt templates (Claude Code Ctrl+G buffer)
+vim.keymap.set("n", "<leader>pt", function() require("prompt_snippets").pick() end, { desc = "Prompt template" })
+
 vim.keymap.set("n", "<leader>up", vim.pack.update)
 vim.pack.add({
     { src = "https://github.com/mellow-theme/mellow.nvim" },
