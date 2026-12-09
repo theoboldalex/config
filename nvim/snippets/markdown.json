@@ -1,0 +1,80 @@
+{
+  "Feature brief": {
+    "prefix": "brief",
+    "description": "Feature brief for an agent",
+    "body": [
+      "## Goal",
+      "${1:What should exist when this is done}",
+      "",
+      "## Context",
+      "${2:Relevant files, constraints, links}",
+      "",
+      "## Done when",
+      "- ${3:Feature works as described}",
+      "- Tests added and passing",
+      "- Lint and static analysis clean",
+      "- No unrelated changes",
+      "",
+      "## Verify by",
+      "${4:php artisan test --filter=...}",
+      "",
+      "## Stop and ask only if",
+      "- A decision is irreversible (migrations on prod data, deleting things)",
+      "- ${5:Requirements conflict}",
+      "",
+      "Plan first. Commit after each step.$0"
+    ]
+  },
+  "Bug brief": {
+    "prefix": "bug",
+    "description": "Bug fix brief for an agent",
+    "body": [
+      "## Bug",
+      "${1:What happens}",
+      "",
+      "## Expected",
+      "${2:What should happen}",
+      "",
+      "## Repro",
+      "${3:Steps, URL, input}",
+      "",
+      "## Approach",
+      "1. Reproduce with a failing test first.",
+      "2. Find the root cause before editing. State it in one sentence.",
+      "3. Fix, then run the failing test and the related suite.",
+      "",
+      "## Done when",
+      "- Failing test now passes",
+      "- ${4:Related suite passes}",
+      "- No unrelated changes$0"
+    ]
+  },
+  "Explore question": {
+    "prefix": "explore",
+    "description": "Read-only codebase question",
+    "body": [
+      "Read-only: do not edit any files.",
+      "",
+      "## Question",
+      "${1:How does X work, end to end?}",
+      "",
+      "## Answer format",
+      "- Short summary first",
+      "- Then the flow, step by step, citing file:line",
+      "- Note anything surprising or risky",
+      "- Save the result to docs/architecture/${2:topic}.md$0"
+    ]
+  },
+  "Review feedback": {
+    "prefix": "review",
+    "description": "Batch review feedback for an agent",
+    "body": [
+      "Address this review feedback. Keep changes minimal.",
+      "",
+      "- ${1:file:line - change}",
+      "- ${2:file:line - change}",
+      "",
+      "Re-run ${3:the tests} when done and show the output.$0"
+    ]
+  }
+}
