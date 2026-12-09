@@ -52,6 +52,7 @@ vim.lsp.config('*', { root_markers = { ".git" } })
 vim.lsp.enable({ 'clangd', 'lua' })
 
 -- prompt templates (Claude Code Ctrl+G buffer)
+vim.keymap.set("n", "<leader>p", "<Nop>") -- stop a slow <leader>pt falling through to "p" (paste)
 vim.keymap.set("n", "<leader>pt", function() require("prompt_snippets").pick() end, { desc = "Prompt template" })
 
 vim.keymap.set("n", "<leader>up", vim.pack.update)
