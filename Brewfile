@@ -4,6 +4,7 @@ brew "jq"
 brew "fzf"
 brew "ripgrep"
 brew "lazygit"
+brew "tokei"
 
 # Apps
 cask "ghostty"
