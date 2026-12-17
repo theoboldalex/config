@@ -37,14 +37,12 @@ link "$DOTFILES/.zshrc" "$HOME/.zshrc"
 # vim config
 link "$DOTFILES/.vimrc" "$HOME/.vimrc"
 
-# emacs config
-link "$DOTFILES/.emacs" "$HOME/.emacs"
-
 # ghostty config
 link "$DOTFILES/ghostty" "$CONFIG/ghostty"
 
-# nvim config
-link "$DOTFILES/nvim" "$CONFIG/nvim"
+# zed config (settings only: the rest of ~/.config/zed is machine state)
+mkdir -p "$CONFIG/zed"
+link "$DOTFILES/zed/settings.json" "$CONFIG/zed/settings.json"
 
 # claude code
 mkdir -p "$HOME/.claude"

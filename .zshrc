@@ -10,8 +10,10 @@ zstyle ':vcs_info:git:*' formats '%b '
 setopt PROMPT_SUBST
 PROMPT='%F{blue}%~%f %F{green}${vcs_info_msg_0_}%f$ '
 
+# EDITOR
+export EDITOR="zed --wait" VISUAL="zed --wait"
+
 # ALIAS
-alias vi="nvim"
 alias l="ls -lah --color=auto"
 
 if [ -f "$HOME/.local/bin/env" ]; then
@@ -31,3 +33,8 @@ autoload -U compinit && compinit
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 
 # zprof
+
+# Machine-only config (not tracked)
+if [ -f "$HOME/.zshrc.local" ]; then
+    source "$HOME/.zshrc.local"
+fi

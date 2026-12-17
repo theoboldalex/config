@@ -3,8 +3,6 @@ brew "gh"
 brew "jq"
 brew "fzf"
 brew "ripgrep"
-brew "neovim"
-brew "tree-sitter-cli"
 brew "lazygit"
 
 # Apps
@@ -12,4 +10,12 @@ cask "ghostty"
 cask "bruno"
 cask "slack"
 cask "raycast"
+cask "brave-browser"
+cask "zed"
+cask "claude"
+cask "linear"
+cask "docker-desktop"
 cask "yubico-authenticator"
+
+# Fonts
+cask "font-monaspace"
