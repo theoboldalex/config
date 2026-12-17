@@ -14,6 +14,7 @@ cask "brave-browser"
 cask "zed"
 cask "claude"
 cask "linear"
+cask "obsidian"
 cask "docker-desktop"
 cask "yubico-authenticator"
 
